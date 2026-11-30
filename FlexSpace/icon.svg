@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <style>
+      .a { isolation: isolate; }
+      .c { fill: #e2e2e2; }
+      .d { fill: #999999; }
+      .e { fill: #a0a0a0; }
+      .f { fill: #f6f6f6; }
+      .g { fill: #cccccc; }
+      .h { fill: #00bfff; }
+      .i { fill: url(#foldShadow); }
+    </style>
+    <linearGradient id="foldShadow" x1="100" y1="108" x2="142" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0.2" stop-color="#000000" stop-opacity="0.14" />
+      <stop offset="0.7" stop-color="#000000" stop-opacity="0.02" />
+      <stop offset="1" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="topArrow" x1="126" y1="70" x2="170" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00bfff" />
+      <stop offset="1" stop-color="#0091ff" />
+    </linearGradient>
+    <linearGradient id="bottomArrow" x1="66" y1="122" x2="22" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00bfff" />
+      <stop offset="1" stop-color="#0091ff" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000000" flood-opacity="0.20" />
+    </filter>
+  </defs>
+  <title>FlexSpace</title>
+
+  <g class="a" filter="url(#shadow)">
+    <!-- Unfolded middle bridge -->
+    <polygon class="e" points="80 50 112 96 112 142 80 96 80 50" />
+
+    <!-- Bottom-right bar -->
+    <path class="c" d="M178,142H112V96h66a6,6,0,0,1,6,6v34A6,6,0,0,1,178,142Z" />
+    <rect class="d" x="119" y="109" width="18" height="18" />
+    <rect class="d" x="140" y="109" width="18" height="18" />
+    <rect class="d" x="161" y="109" width="18" height="18" />
+    <polygon class="i" points="112 96 112 142 152 142 126 96 112 96" />
+
+    <!-- Top-left bar -->
+    <path class="f" d="M80,96H14a6,6,0,0,1-6-6V56a6,6,0,0,1,6-6H80Z" />
+    <rect class="g" x="16" y="61" width="22" height="22" />
+    <rect class="h" x="43" y="61" width="31" height="22" />
+
+    <!-- Top-right arrow -->
+    <g stroke="url(#topArrow)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="126" y1="70" x2="170" y2="70" />
+      <polyline points="159,60 170,70 159,80" />
+    </g>
+
+    <!-- Bottom-left arrow -->
+    <g stroke="url(#bottomArrow)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <line x1="66" y1="122" x2="22" y2="122" />
+      <polyline points="33,112 22,122 33,132" />
+    </g>
+  </g>
+</svg>
