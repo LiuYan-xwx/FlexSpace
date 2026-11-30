@@ -52,10 +52,10 @@
 在仓库根目录运行以下命令即可执行 Release 构建并生成 `.cipx` 插件包（输出在 `FlexSpace/cipx/FlexSpace.cipx`）：
 
 ```powershell
-dotnet build FlexSpace/FlexSpace.csproj -c Release
+./tools/publish.ps1
 ```
 
 ## 反馈与相关
 
-- 原始需求：[ClassIsland#1936](https://github.com/ClassIsland/ClassIsland/issues/1936)
+- 本项目灵感来自于：[ClassIsland#1936](https://github.com/ClassIsland/ClassIsland/issues/1936)
 - 遇到问题或有建议欢迎提 [Issue](https://github.com/LiuYan-xwx/FlexSpace/issues)。
