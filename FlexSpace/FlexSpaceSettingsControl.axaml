@@ -6,10 +6,10 @@
     xmlns:fa="using:FluentAvalonia.UI.Controls"
     xmlns:local="using:FlexSpace"
     x:CompileBindings="True"
-    x:DataType="local:FlexSpaceComponentSettings"
+    x:DataType="local:FlexSpaceSettingsControl"
     x:TypeArguments="local:FlexSpaceComponentSettings">
     <ScrollViewer>
-        <StackPanel Classes="component-settings-container">
+        <StackPanel Classes="component-settings-container animated-intro" DataContext="{Binding RelativeSource={RelativeSource FindAncestor, AncestorType=local:FlexSpaceSettingsControl}}">
             <fa:SettingsExpander
                 Header="权重"
                 Description="同一行有多个空白时，按各自的权重分配剩余宽度。需要大于 0"
@@ -20,7 +20,7 @@
                         AutomationProperties.Name="权重"
                         Increment="1"
                         Minimum="0"
-                        Value="{Binding Weight, Mode=TwoWay}" />
+                        Value="{Binding Settings.Weight, Mode=TwoWay}" />
                 </fa:SettingsExpander.Footer>
             </fa:SettingsExpander>
             <fa:SettingsExpander
@@ -35,7 +35,7 @@
                         Increment="10"
                         Maximum="2147483647"
                         Minimum="0"
-                        Value="{Binding TargetWidth, Mode=TwoWay}" />
+                        Value="{Binding Settings.TargetWidth, Mode=TwoWay}" />
                 </fa:SettingsExpander.Footer>
             </fa:SettingsExpander>
             <fa:SettingsExpander
@@ -43,7 +43,7 @@
                 Description="开启后，正常显示时留白完全透明。关闭后，使用组件高级设置中的不透明度。"
                 IconSource="{ci:FluentIconSource &#xF37D;}">
                 <fa:SettingsExpander.Footer>
-                    <ToggleSwitch AutomationProperties.Name="强制透明" IsChecked="{Binding ForceTransparent, Mode=TwoWay}" />
+                    <ToggleSwitch AutomationProperties.Name="强制透明" IsChecked="{Binding Settings.ForceTransparent, Mode=TwoWay}" />
                 </fa:SettingsExpander.Footer>
             </fa:SettingsExpander>
         </StackPanel>
